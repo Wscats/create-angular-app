@@ -27,7 +27,7 @@ import { DomSanitizer } from '@angular/platform-browser';
      `]
 })
 export class HeaderComponent {
-	html: any;
+	html: unknown;
 	constructor(private sanitizer: DomSanitizer) {
 		this.html = this.sanitizer.bypassSecurityTrustHtml("<p>要进行<span style='color: red'>转换的内容</span>~</p>");
 	}

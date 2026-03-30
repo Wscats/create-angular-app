@@ -1,8 +1,10 @@
-var webpack = require('webpack');
+'use strict';
+
+const webpack = require('webpack');
 //生成入口页面的插件
-var HtmlWebpackPlugin = require('html-webpack-plugin');
+const HtmlWebpackPlugin = require('html-webpack-plugin');
 //封装好的一个拼接路径的方法,将相对路径转为绝对路径
-//var helpers = require('./helpers');
+//const helpers = require('./helpers');
 module.exports = {
 	//入口文件
 	entry: {
